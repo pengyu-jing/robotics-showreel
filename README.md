@@ -68,8 +68,8 @@ and then skips the smudge filter entirely — so every file arrives as a pointer
 stub even when `git-lfs` is installed. Recover the real content with:
 
 ```sh
-git clone git@github.com:pengyu-jing/Robotics-Project-Showreel.git
-cd Robotics-Project-Showreel
+git clone git@github.com:pengyu-jing/robotics-showreel.git
+cd robotics-showreel
 git lfs install --local
 git lfs pull                       # or --include="<path>" for one file
 ```
